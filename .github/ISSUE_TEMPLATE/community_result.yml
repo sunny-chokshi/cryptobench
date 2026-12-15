@@ -1,0 +1,32 @@
+name: Community result
+description: A reproduction or extension you want listed
+body:
+  - type: dropdown
+    attributes: {label: Type, options: [Independent reproduction, Independent extension, Published third-party research]}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Methodology, description: "Versions, settings, commit, changes from defaults"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Result, description: "Including anything that disagrees with the reported numbers"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Evidence, description: "Link to sanitized, legally shareable per-case outputs, or the full reference"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Limitations}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Attribution and any connection to the author}
+    validations: {required: true}
+  - type: checkboxes
+    attributes:
+      label: Sharing and licence
+      options:
+        - label: I have the right to share this, removed credentials and personal data, and agree to the licence terms in CONTRIBUTING.md
+          required: true
+  - type: checkboxes
+    attributes:
+      label: Acknowledgement (optional)
+      options:
+        - label: You may list my name or handle in ACKNOWLEDGEMENTS.md

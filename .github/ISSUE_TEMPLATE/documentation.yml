@@ -1,0 +1,12 @@
+name: Documentation problem
+description: Something is wrong, unclear, out of date or hard to use
+labels: [documentation]
+body:
+  - type: input
+    attributes: {label: File or page}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: What is wrong, description: "Paste the command and error if there is one"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: What you expected}

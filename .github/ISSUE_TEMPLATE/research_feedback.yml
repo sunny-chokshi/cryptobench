@@ -1,0 +1,15 @@
+name: Research feedback
+description: A label, method, control, claim or limitation you question
+body:
+  - type: textarea
+    attributes: {label: Claim or item, description: "Quote it and give the file, sample ID or section"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Your concern or finding, description: "Disagreement is welcome"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Evidence, description: "Output, reasoning or a full reference (authors, title, venue, year, DOI or arXiv)"}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Connection to the author, description: "Write none if none"}
+    validations: {required: true}

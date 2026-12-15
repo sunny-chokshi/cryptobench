@@ -100,7 +100,7 @@ Per-class counts are small (four vulnerable and two secure snippets per class), 
 
 Paper: S. Chokshi, "Known-Bad Names, Unknown-Bad Uses: What Local Code Models Detect When They Review Cryptographic API Misuse," preprint, Zenodo, 2026. doi:[10.5281/zenodo.23113861](https://doi.org/10.5281/zenodo.23113861).
 
-Dataset: S. Chokshi, "CryptoBench: A benchmark of cryptographic API misuse for evaluating LLM code reviewers," Zenodo, 2026. All versions: doi:10.5281/zenodo.23067051 (v1.0.0: doi:10.5281/zenodo.23067052). See also `CITATION.cff`.
+Dataset: S. Chokshi, "CryptoBench: A benchmark of cryptographic API misuse for evaluating LLM code reviewers," Zenodo, 2026. All versions: doi:10.5281/zenodo.23067051 (v1.0.0: doi:10.5281/zenodo.23067052; v1.1.1: doi:10.5281/zenodo.23770945). The latest Zenodo version is 1.1.1, a packaging release: snippets, harness and results are byte-identical to 1.0.0. See also `CITATION.cff`.
 
 ## License
 

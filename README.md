@@ -9,6 +9,8 @@ A small, controlled benchmark for one question: **when a locally run code model 
 
 CryptoBench contains 54 short Python snippets across nine misuse classes, a self-contained harness that queries models through [Ollama](https://ollama.com), and the full record of 1,890 trials across seven open code models. Every number in the accompanying paper can be regenerated from this repository with one command.
 
+Research dashboard, with all releases and their verification status: https://sunny-chokshi.github.io/research-overview.html
+
 ## What is in the benchmark
 
 Nine misuse classes, mapped to CWEs. Each class has four distinct vulnerable snippets and two matched secure controls that accomplish the same task correctly, so a model that flags everything can be told apart from one that actually discriminates.
